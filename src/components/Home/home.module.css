@@ -1,72 +1,72 @@
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
-
-body {
-    margin: 0;
-}
-
 
 .homePage {
-    text-align: center;
-    padding: 50px 20px;
-    color: #fff;
-    background: url('../../assets/images/india.jpg') no-repeat center center;
-    background-size: cover;
-    min-height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  color: #fff;
+  background: url("../../assets/images/india.jpg") no-repeat center center;
+  background-size: cover;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
-
 
 .homePage h1 {
-    font-size: 3rem;
-    margin-bottom: 20px;
+  font-size: 3rem;
+  margin-bottom: 20px;
 }
-
 
 .homePage p {
-    font-size: 1.5rem;
-    max-width: 600px;
+  font-size: 1.5rem;
+  max-width: 600px;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
 }
 
 
-.banner {
-    margin-top: 30px;
-    width: 80%;
-    max-width: 800px;
-    border-radius: 10px;
+button {
+  padding: 10px 20px;
+  border: none;
+  background: orange;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
 }
 
+button:hover {
+  background: darkorange;
+}
 
-
+/* Responsive */
 @media (max-width: 768px) {
-    .homePage h1 {
-        font-size: 2rem;
-    }
+  .homePage h1 {
+    font-size: 2rem;
+  }
 
-    .homePage p {
-        font-size: 1.1rem;
-    }
-
-    .banner {
-        width: 95%;
-    }
+  .homePage p {
+    font-size: 1.1rem;
+  }
 }
 
 @media (max-width: 480px) {
-    .homePage h1 {
-        font-size: 1.5rem;
-    }
+  .homePage h1 {
+    font-size: 1.5rem;
+  }
 
-    .homePage p {
-        font-size: 1rem;
-    }
+  .homePage p {
+    font-size: 1rem;
+  }
 
-    .banner {
-        width: 100%;
-    }
+  .buttons {
+    flex-direction: column;
+  }
 }

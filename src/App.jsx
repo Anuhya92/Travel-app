@@ -3,6 +3,7 @@ import Home from "./components/Home";
 import Places from "./components/Places";
 import Food from "./components/Food";
 import Navigation from "./components/Navigation";
+import Footer from "./components/Footer"
 
 function App() {
   const [page, setPage] = useState("home");
@@ -25,7 +26,9 @@ function App() {
       <div key={page} >
         {pages[page]}
       </div>
+      <Footer setPage={handlePageChange} />
     </div>
+    
   );
 }
 
