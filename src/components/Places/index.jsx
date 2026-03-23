@@ -1,4 +1,4 @@
-import styles from "./places.module.css";
+import styles from "./Places.module.css";
 import { data } from "../../data/data";
 import { getImageURL } from "../../utils/image";
 

@@ -1,4 +1,4 @@
-import styles from "./food.module.css";
+import styles from "./Food.module.css";
 import { data } from "../../data/data";
 import { getImageURL } from "../../utils/image";
 
