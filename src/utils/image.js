@@ -1,1 +1,3 @@
-export const getImageURL = (imageName) => `./src/assets/images/${imageName}`;
+export const getImageURL = (imageName) => {
+  return new URL(`../assets/images/${imageName}`, import.meta.url).href;
+};
